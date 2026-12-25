@@ -1,0 +1,21 @@
+# Camera
+persist.vendor.camera.perfcapture=1
+ro.face.sense_service.camera_id=5
+
+# FM
+vendor.hw.fm.init=0
+
+#system property for camera
+persist.vendor.camera.multicam.hwsync=true
+#enable fps match
+persist.vendor.camera.multicam.fpsmatch=true
+#system property for camera advance feature
+persist.vendor.camera.enableAdvanceFeatures=0x247
+persist.vendor.camera.perfcapture=1
+#enable sw frame sync
+persist.vendor.camera.multicam.framesync=1
+#ir led brightness
+camera.irled.brightness=72
+
+# Recovery
+ro.recovery.ui.margin_height=87
